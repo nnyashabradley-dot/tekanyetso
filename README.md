@@ -8,16 +8,17 @@ being told, and predicting the next published rate in public before it appears.
 
 ## Live track record
 
-*Updated 2026-12-17 11:00. Latest Bank publication: 2026-12-17.*
+*Updated 2026-12-20 15:51. Latest Bank publication: 2026-12-18.*
 
-- **41 predictions scored.** Mean absolute error 3.24 bp, RMS 4.36 bp, mean -0.46 bp.
+- **42 predictions scored.** Mean absolute error 3.33 bp, RMS 4.44 bp, mean -0.28 bp.
 - For scale: the same model's out-of-sample RMS over 2011-2026 in the backtest is 3.56 bp, and the Bank's own four-decimal rounding puts a floor of about 3 bp under any prediction anchored on a published rate.
-- **Coverage: 41 of 68 publication days predicted.** Missed: 2026-09-17, 2026-09-23, 2026-09-25, 2026-09-29, 2026-10-02, 2026-10-06, 2026-10-07, 2026-10-09, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-20, 2026-10-21, 2026-10-23, 2026-10-28, 2026-10-30, 2026-11-04, 2026-11-05, 2026-11-17, 2026-11-18, 2026-11-25, 2026-11-27, 2026-12-02, 2026-12-08, 2026-12-11, 2026-12-15, 2026-12-17.
+- **Coverage: 42 of 69 publication days predicted.** Missed: 2026-09-17, 2026-09-23, 2026-09-25, 2026-09-29, 2026-10-02, 2026-10-06, 2026-10-07, 2026-10-09, 2026-10-12, 2026-10-14, 2026-10-16, 2026-10-20, 2026-10-21, 2026-10-23, 2026-10-28, 2026-10-30, 2026-11-04, 2026-11-05, 2026-11-17, 2026-11-18, 2026-11-25, 2026-11-27, 2026-12-02, 2026-12-08, 2026-12-11, 2026-12-15, 2026-12-17.
 - Scheduled predictions run at 09:00 Gaborone time; the Made column shows the actual time. A *same day* prediction was made when the Bank's file did not yet contain that day's rate.
 
 | Target date | Made | Predicted | Error (bp) |
 |---|---|---:|---:|
-| 2026-12-18 | 2026-12-17 11:00 | -1.329811 | pending |
+| 2026-12-21 | 2026-12-20 15:51 | -1.329743 | pending |
+| 2026-12-18 | 2026-12-17 11:00 | -1.329811 | +7.04 |
 | 2026-12-16 | 2026-12-15 12:27 | -1.329338 | -1.32 |
 | 2026-12-14 | 2026-12-11 11:46 | -1.330630 | -8.24 |
 | 2026-12-10 | 2026-12-09 11:05 | -1.332067 | +3.86 |
@@ -26,7 +27,6 @@ being told, and predicting the next published rate in public before it appears.
 | 2026-12-04 | 2026-12-03 11:00 | -1.341405 | -6.73 |
 | 2026-12-03 | 2026-12-02 11:00 | -1.343751 | +4.01 |
 | 2026-12-01 | 2026-11-30 12:40 | -1.344383 | +3.71 |
-| 2026-11-30 | 2026-11-29 11:00 | -1.345537 | +3.35 |
 
 Every prediction ever made is in `predictions.csv`, which is append-only; its git history shows when each row was written.
 
