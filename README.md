@@ -8,7 +8,7 @@ being told, and predicting the next published rate in public before it appears.
 
 ## Live track record
 
-*Updated 2026-12-20 15:51. Latest Bank publication: 2026-12-18.*
+*Updated 2026-12-21 12:42. Latest Bank publication: 2026-12-18.*
 
 - **42 predictions scored.** Mean absolute error 3.33 bp, RMS 4.44 bp, mean -0.28 bp.
 - For scale: the same model's out-of-sample RMS over 2011-2026 in the backtest is 3.56 bp, and the Bank's own four-decimal rounding puts a floor of about 3 bp under any prediction anchored on a published rate.
